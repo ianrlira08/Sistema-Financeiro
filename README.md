@@ -1,4 +1,4 @@
-# Sistema Financeiro (M0049)
+# Sistema Financeiro
 
 **Aplicação individual de terminal para gerenciamento de carteiras financeiras, lançamentos e conversão automática de moedas.**
 
@@ -13,7 +13,7 @@
 
 ## 1. Sobre o projeto
 
-O **Sistema Financeiro (M0049)** é uma aplicação desenvolvida em Java 21 para organizar carteiras financeiras, registrar movimentações de entrada e saída e acompanhar saldos diretamente pelo terminal, com persistência relacional em MySQL via JDBC.
+O **Sistema Financeiro** é uma aplicação desenvolvida em Java 21 para organizar carteiras financeiras, registrar movimentações de entrada e saída e acompanhar saldos diretamente pelo terminal, com persistência relacional em MySQL via JDBC.
 
 O projeto separa a aplicação em camadas bem definidas: modelos de domínio, acesso a dados (`DAO`), regras de negócio e integração externa (`service`) e interface interativa no terminal (`Main`).
 

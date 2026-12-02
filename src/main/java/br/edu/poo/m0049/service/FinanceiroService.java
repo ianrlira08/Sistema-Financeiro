@@ -148,4 +148,15 @@ public class FinanceiroService {
         }
         return new br.edu.poo.m0049.dao.LancamentoDAO().listarPorCarteira(carteiraId);
     }
+
+    public boolean excluirCarteira(Long carteiraId) throws SQLException {
+        if (carteiraId == null) {
+            throw new IllegalArgumentException("Informe o ID da carteira.");
+        }
+
+        carteiraDAO.buscarPorId(carteiraId)
+                .orElseThrow(() -> new IllegalArgumentException("Carteira não encontrada: ID " + carteiraId));
+
+        return carteiraDAO.excluirPorId(carteiraId);
+    }
 }

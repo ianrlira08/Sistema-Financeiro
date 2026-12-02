@@ -35,6 +35,7 @@ public class Main {
                     case "2" -> listarCarteiras(financeiroService);
                     case "3" -> registrarLancamento(scanner, financeiroService);
                     case "4" -> listarLancamentos(scanner, financeiroService);
+                    case "5" -> excluirCarteira(scanner, financeiroService);
                     case "0" -> {
                         executando = false;
                         System.out.println("Encerrando aplicação financeira. Até mais!");
@@ -52,11 +53,12 @@ public class Main {
     }
 
     private static void exibirMenu() {
-        System.out.println("\n=== SISTEMA FINANCEIRO (M0049) ===");
+        System.out.println("\n=== SISTEMA FINANCEIRO ===");
         System.out.println("1 - Criar carteira");
         System.out.println("2 - Listar carteiras e saldos");
         System.out.println("3 - Registrar lançamento (ENTRADA / SAIDA)");
         System.out.println("4 - Listar lançamentos de uma carteira");
+        System.out.println("5 - Excluir carteira");
         System.out.println("0 - Sair");
         System.out.print("Escolha uma opção: ");
     }
@@ -127,6 +129,27 @@ public class Main {
         System.out.println("\n--- Lançamentos da Carteira #" + carteiraId + " ---");
         for (Lancamento l : lancamentos) {
             System.out.println(l);
+        }
+    }
+
+    private static void excluirCarteira(Scanner scanner, FinanceiroService service) throws SQLException {
+        listarCarteiras(service);
+        System.out.print("ID da carteira que deseja excluir: ");
+        Long carteiraId = lerLong(scanner);
+
+        System.out.print("Confirma a exclusão da carteira #" + carteiraId + " e de seus lançamentos? (s/N): ");
+        String confirmacao = scanner.nextLine().trim().toLowerCase();
+
+        if (!confirmacao.equals("s") && !confirmacao.equals("sim")) {
+            System.out.println("Exclusão cancelada.");
+            return;
+        }
+
+        boolean removida = service.excluirCarteira(carteiraId);
+        if (removida) {
+            System.out.println("Carteira #" + carteiraId + " excluída com sucesso.");
+        } else {
+            System.out.println("Não foi possível excluir a carteira #" + carteiraId + ".");
         }
     }
 

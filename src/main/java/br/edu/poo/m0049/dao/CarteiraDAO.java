@@ -109,4 +109,16 @@ public class CarteiraDAO {
         }
         return c;
     }
+
+    public boolean excluirPorId(Long id) throws SQLException {
+        String sql = "DELETE FROM carteira WHERE id = ?";
+
+        try (Connection conn = ConexaoFactory.getConnection();
+             PreparedStatement stmt = conn.prepareStatement(sql)) {
+
+            stmt.setLong(1, id);
+            int linhasAfetadas = stmt.executeUpdate();
+            return linhasAfetadas > 0;
+        }
+    }
 }

@@ -96,7 +96,7 @@ Sistema-Financeiro/
    - Listar lançamentos (`4`): busca na tabela `lancamento` os registros filtrados pelo `carteira_id` informado.
 
 ## IMPORTANTE!
-O arquivo .env permanece ignorado pelo Git (.gitignore) para não expor credenciais locais no repositório, portanto não vai para o GitHub. Quem for rodar o projeto deve criar o .env localmente antes de executar a aplicação:
+O arquivo .env permanece ignorado pelo Git (.gitignore) para não expor credenciais locais no repositório, portanto não vai para o GitHub. Quem for rodar o projeto deve criar o .env localmente antes de executar a aplicação ou modificar o arquivo presente:
   1. Na raiz do projeto, copie o arquivo .env.example e renomeie a cópia para .env.
   2. Revise os valores conforme o ambiente local (especialmente DB_USER e DB_PASSWORD, caso o MySQL utilize outro usuário ou senha):
      ```json[{

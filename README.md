@@ -80,7 +80,7 @@ Sistema-Financeiro/
 ## 6. Tabelas
 
 ```text
-|   Tabela   |                                      Função                                      |                                Colunas principais                                         |
+|   Tabela   |                                      Função                                      |                                    Colunas principais                                     |
 |  carteira  |          Armazena as carteiras financeiras e o saldo atual de cada uma           |                        "id, nome, moeda_padrao, saldo, criado_em"                         |
 | lancamento | Registra entradas e saídas vinculadas a uma carteira (1:N com ON DELETE CASCADE) | "id, carteira_id, descricao, tipo, valor, moeda_original, valor_convertido, data_registro"|
 ```
@@ -106,6 +106,5 @@ O arquivo .env permanece ignorado pelo Git (.gitignore) para não expor credenci
      DB_USER=root
      DB_PASSWORD=
      EXCHANGE_API_URL=https://www.frankfurter.app
-     }]
      ```
   

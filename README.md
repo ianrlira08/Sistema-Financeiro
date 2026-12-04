@@ -94,10 +94,6 @@ Sistema-Financeiro/
    - istar carteiras (`2`): consulta a tabela carteira para exibir os saldos atualizados.
    - Registrar lançamento (`3`): se `moeda_original` for diferente de `moeda_padrao`, converte o valor via `ConversorMoedaService` para `valor_convertido`; em seguida, insere em `lancamento` e atualiza `saldo` em `carteira` dentro da mesma transação JDBC.
     - Listar lançamentos (`4`): busca na tabela `lancamento` os registros filtrados pelo `carteira_id` informado.
-    - Criar carteira (`1`): grava um registro na tabela `carteira` com o `saldo` inicial e a `moeda_padrao` (ex.: `BRL`, `USD`, `EUR`).
-    - istar carteiras (`2`): consulta a tabela carteira para exibir os saldos atualizados.
-    - Registrar lançamento (`3`): se `moeda_original` for diferente de `moeda_padrao`, converte o valor via `ConversorMoedaService` para `valor_convertido`; em seguida, insere em `lancamento` e atualiza `saldo` em `carteira` dentro da mesma transação JDBC.
-    - Listar lançamentos (`4`): busca na tabela `lancamento` os registros filtrados pelo `carteira_id` informado.
 
 ## IMPORTANTE!
 Quem for rodar o projeto deve criar o .env localmente antes de executar a aplicação ou modificar o arquivo presente:

@@ -91,7 +91,7 @@ Sistema-Financeiro/
 2. Inicie a aplicação (`Main.java`): `ConexaoFactory.inicializarBanco()` cria o banco (`CREATE DATABASE IF NOT EXISTS`) e as tabelas `carteira` e `lancamento` (`CREATE TABLE IF NOT EXISTS`) caso ainda não existam.
 3. Opere pelo menu no terminal:
    - Criar carteira (`1`): grava um registro na tabela `carteira` com o `saldo` inicial e a `moeda_padrao` (ex.: `BRL`, `USD`, `EUR`).
-   - istar carteiras (`2`): consulta a tabela carteira para exibir os saldos atualizados.
+   - Listar carteiras (`2`): consulta a tabela carteira para exibir os saldos atualizados.
    - Registrar lançamento (`3`): se `moeda_original` for diferente de `moeda_padrao`, converte o valor via `ConversorMoedaService` para `valor_convertido`; em seguida, insere em `lancamento` e atualiza `saldo` em `carteira` dentro da mesma transação JDBC.
     - Listar lançamentos (`4`): busca na tabela `lancamento` os registros filtrados pelo `carteira_id` informado.
 
@@ -112,5 +112,5 @@ Quem for rodar o projeto deve criar o .env localmente antes de executar a aplica
 
 Ian Rafael de Lira Souza Silva - Desenvolvedor |
 Talles Pacheco - Professor |
-Projeto Acadêmico da Diciplina de Programação Orientada a Objetos |
+Projeto Acadêmico da Disciplina de Programação Orientada a Objetos |
 Autarquia de Ensino Superior de Arcoverde - Centro de Ensino Superior de Arcoverde 

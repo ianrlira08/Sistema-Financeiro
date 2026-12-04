@@ -68,7 +68,7 @@ public class Main {
         String nome = scanner.nextLine();
 
         System.out.print("Moeda padrão (ex.: BRL, USD, EUR) [padrão BRL]: ");
-        String moeda = scanner.nextLine();
+        String moeda = scanner.nextLine().toUpperCase();
         if (moeda.isBlank()) {
             moeda = "BRL";
         }
@@ -108,7 +108,7 @@ public class Main {
         BigDecimal valor = lerBigDecimal(scanner);
 
         System.out.print("Moeda original (ex.: BRL, USD, EUR): ");
-        String moedaOriginal = scanner.nextLine();
+        String moedaOriginal = scanner.nextLine().toUpperCase();
 
         Lancamento lancamento = service.registrarLancamento(
                 carteiraId, descricao, tipo, valor, moedaOriginal

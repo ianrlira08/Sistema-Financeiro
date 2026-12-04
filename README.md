@@ -90,32 +90,17 @@ Sistema-Financeiro/
 1. Garanta que o MySQL esteja ativo na porta configurada no `.env` (`padrão localhost:3306`) e que o usuário tenha permissão para criar bancos/tabelas e manipular registros (`CREATE`, `SELECT`, `INSERT`, `UPDATE`).
 2. Inicie a aplicação (`Main.java`): `ConexaoFactory.inicializarBanco()` cria o banco (`CREATE DATABASE IF NOT EXISTS`) e as tabelas `carteira` e `lancamento` (`CREATE TABLE IF NOT EXISTS`) caso ainda não existam.
 3. Opere pelo menu no terminal:
-<<<<<<< HEAD
    - Criar carteira (`1`): grava um registro na tabela `carteira` com o `saldo` inicial e a `moeda_padrao` (ex.: `BRL`, `USD`, `EUR`).
    - istar carteiras (`2`): consulta a tabela carteira para exibir os saldos atualizados.
    - Registrar lançamento (`3`): se `moeda_original` for diferente de `moeda_padrao`, converte o valor via `ConversorMoedaService` para `valor_convertido`; em seguida, insere em `lancamento` e atualiza `saldo` em `carteira` dentro da mesma transação JDBC.
-   - Listar lançamentos (`4`): busca na tabela `lancamento` os registros filtrados pelo `carteira_id` informado.
-
-## IMPORTANTE!
-O arquivo .env permanece ignorado pelo Git (.gitignore) para não expor credenciais locais no repositório, portanto não vai para o GitHub. Quem for rodar o projeto deve criar o .env localmente antes de executar a aplicação ou modificar o arquivo presente:
-  1. Na raiz do projeto, copie o arquivo .env.example e renomeie a cópia para .env.
-  2. Revise os valores conforme o ambiente local (especialmente DB_USER e DB_PASSWORD, caso o MySQL utilize outro usuário ou senha):
-     ```json[{
-     DB_HOST=localhost
-     DB_PORT=3306
-     DB_NAME=financeiro_poo
-     DB_USER=root
-     DB_PASSWORD=
-     EXCHANGE_API_URL=https://www.frankfurter.app
-     ```
-=======
+    - Listar lançamentos (`4`): busca na tabela `lancamento` os registros filtrados pelo `carteira_id` informado.
     - Criar carteira (`1`): grava um registro na tabela `carteira` com o `saldo` inicial e a `moeda_padrao` (ex.: `BRL`, `USD`, `EUR`).
     - istar carteiras (`2`): consulta a tabela carteira para exibir os saldos atualizados.
     - Registrar lançamento (`3`): se `moeda_original` for diferente de `moeda_padrao`, converte o valor via `ConversorMoedaService` para `valor_convertido`; em seguida, insere em `lancamento` e atualiza `saldo` em `carteira` dentro da mesma transação JDBC.
     - Listar lançamentos (`4`): busca na tabela `lancamento` os registros filtrados pelo `carteira_id` informado.
 
 ## IMPORTANTE!
-O arquivo .env permanece ignorado pelo Git (.gitignore) para não expor credenciais locais no repositório, portanto não vai para o GitHub. Quem for rodar o projeto deve criar o .env localmente antes de executar a aplicação ou modificar o arquivo presente:
+Quem for rodar o projeto deve criar o .env localmente antes de executar a aplicação ou modificar o arquivo presente:
 1. Na raiz do projeto, copie o arquivo .env.example e renomeie a cópia para .env.
 2. Revise os valores conforme o ambiente local (especialmente DB_USER e DB_PASSWORD, caso o MySQL utilize outro usuário ou senha):
    ```json[{
@@ -127,3 +112,9 @@ O arquivo .env permanece ignorado pelo Git (.gitignore) para não expor credenci
    EXCHANGE_API_URL=https://www.frankfurter.app
    ```
   
+## MENÇÕES
+
+Ian Rafael de Lira Souza Silva - Desenvolvedor
+Talles Pacheco - Professor
+Projeto Acadêmico da Diciplina de Programação Orientada a Objetos
+Autarquia de Ensino Superior de Arcoverde - Centro de Ensino Superior de Arcoverde

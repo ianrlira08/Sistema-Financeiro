@@ -126,5 +126,4 @@ O arquivo .env permanece ignorado pelo Git (.gitignore) para não expor credenci
    DB_PASSWORD=
    EXCHANGE_API_URL=https://www.frankfurter.app
    ```
->>>>>>> 02a64ce (Adicionando opção de remover carteira)
   

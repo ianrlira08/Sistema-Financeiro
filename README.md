@@ -110,7 +110,7 @@ Quem for rodar o projeto deve criar o .env localmente antes de executar a aplica
   
 ## MENÇÕES
 
-Ian Rafael de Lira Souza Silva - Desenvolvedor
-Talles Pacheco - Professor
-Projeto Acadêmico da Diciplina de Programação Orientada a Objetos
-Autarquia de Ensino Superior de Arcoverde - Centro de Ensino Superior de Arcoverde
+Ian Rafael de Lira Souza Silva - Desenvolvedor |
+Talles Pacheco - Professor |
+Projeto Acadêmico da Diciplina de Programação Orientada a Objetos |
+Autarquia de Ensino Superior de Arcoverde - Centro de Ensino Superior de Arcoverde 
